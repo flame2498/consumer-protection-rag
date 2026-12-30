@@ -1,0 +1,12 @@
+streamlit>=1.37,<2
+python-dotenv>=1,<2
+langchain-google-genai>=4,<6
+langchain>=1,<2
+langchain-core>=1,<2
+pymupdf>=1.26.6,<2
+tessdata.fast-eng
+langchain-huggingface>=1,<2
+langchain-qdrant>=1,<2
+qdrant-client>=1.15,<2
+sentence-transformers>=5
+transformers>=4.41
